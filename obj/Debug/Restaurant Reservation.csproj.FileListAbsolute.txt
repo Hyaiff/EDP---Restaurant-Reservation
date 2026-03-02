@@ -1,0 +1,10 @@
+C:\Users\1\Desktop\Restaurant Reservation\bin\Debug\Restaurant Reservation.exe.config
+C:\Users\1\Desktop\Restaurant Reservation\bin\Debug\Restaurant Reservation.exe
+C:\Users\1\Desktop\Restaurant Reservation\bin\Debug\Restaurant Reservation.pdb
+C:\Users\1\Desktop\Restaurant Reservation\obj\Debug\Restaurant Reservation.csproj.AssemblyReference.cache
+C:\Users\1\Desktop\Restaurant Reservation\obj\Debug\Restaurant_Reservation.frmRestaurantReservation.resources
+C:\Users\1\Desktop\Restaurant Reservation\obj\Debug\Restaurant_Reservation.Properties.Resources.resources
+C:\Users\1\Desktop\Restaurant Reservation\obj\Debug\Restaurant Reservation.csproj.GenerateResource.cache
+C:\Users\1\Desktop\Restaurant Reservation\obj\Debug\Restaurant Reservation.csproj.CoreCompileInputs.cache
+C:\Users\1\Desktop\Restaurant Reservation\obj\Debug\Restaurant Reservation.exe
+C:\Users\1\Desktop\Restaurant Reservation\obj\Debug\Restaurant Reservation.pdb
